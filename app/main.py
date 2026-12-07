@@ -3,8 +3,8 @@ from pathlib import Path
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
-from models.report import Report
-from storage.file import FileManager
+from schemas.report import Report
+from db.file import FileManager
 
 STORAGE_DIRECTORY = os.getenv("HW4_DIR") or "/tmp"
 
